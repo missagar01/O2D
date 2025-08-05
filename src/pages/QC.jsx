@@ -39,7 +39,7 @@
 //     try {
 //       const timestamp = new Date().getTime();
 //       const response = await fetch(
-//         `https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec?sheet=ORDER-INVOICE&timestamp=${timestamp}`
+//         `https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec?sheet=ORDER-INVOICE&timestamp=${timestamp}`
 //       );
 //       const json = await response.json();
 
@@ -275,7 +275,7 @@
 //       const base64Data = pdfResult.fileUrl.split(",")[1];
 
 //       const uploadResponse = await fetch(
-//         "https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec",
+//         "https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec",
 //         {
 //           method: "POST",
 //           headers: {
@@ -344,14 +344,14 @@
 
 //       // Update the Google Sheet
 //       const updateResponse = await fetch(
-//         "https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec",
+//         "https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec",
 //         {
 //           method: "POST",
 //           headers: {
 //             "Content-Type": "application/x-www-form-urlencoded",
 //           },
 //           body: new URLSearchParams({
-//             sheetId: "13t-k1QO-LaJnvtAo2s4qjO97nh9XOqpM3SvTef9CaaY",
+//             sheetId: "1-XC_skvApVDymxDm8O2CtImaDEAnEtChKekT2URbj1E",
 //             sheetName: "ORDER-INVOICE",
 //             action: "update",
 //             rowIndex: currentItem.id + 6,
@@ -1046,7 +1046,7 @@ const QC = () => {
     try {
       const timestamp = new Date().getTime();
       const response = await fetch(
-        `https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec?sheet=ORDER-INVOICE&timestamp=${timestamp}`
+        `https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec?sheet=ORDER-INVOICE&timestamp=${timestamp}`
       );
       const json = await response.json();
 
@@ -1282,7 +1282,7 @@ const QC = () => {
       const base64Data = pdfResult.fileUrl.split(",")[1];
 
       const uploadResponse = await fetch(
-        "https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec",
+        "https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec",
         {
           method: "POST",
           headers: {
@@ -1293,7 +1293,7 @@ const QC = () => {
             fileName: pdfResult.fileName,
             base64Data: base64Data,
             mimeType: "application/pdf",
-            folderId: "1kecfwGffVCpLrZPwqHNUzCcGZlXOaYA5",
+            folderId: "1AmJvj-L1VCf6VQqIhCr-7U-tRu2BGaaq",
           }),
         }
       );
@@ -1351,14 +1351,14 @@ const QC = () => {
 
       // Update the Google Sheet
       const updateResponse = await fetch(
-        "https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec",
+        "https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec",
         {
           method: "POST",
           headers: {
             "Content-Type": "application/x-www-form-urlencoded",
           },
           body: new URLSearchParams({
-            sheetId: "13t-k1QO-LaJnvtAo2s4qjO97nh9XOqpM3SvTef9CaaY",
+            sheetId: "1-XC_skvApVDymxDm8O2CtImaDEAnEtChKekT2URbj1E",
             sheetName: "ORDER-INVOICE",
             action: "update",
             rowIndex: currentItem.id + 6,

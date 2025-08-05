@@ -23,7 +23,7 @@
 //       // Adding timestamp to URL to prevent caching
 //       const timestamp = new Date().getTime();
 //       const response = await fetch(
-//         `https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec?sheet=INVOICE-DELIVERY&timestamp=${timestamp}`
+//         `https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec?sheet=INVOICE-DELIVERY&timestamp=${timestamp}`
 //       );
 //       const json = await response.json();
 
@@ -110,14 +110,14 @@
 //     try {
 //       // Update the Google Sheet
 //       const updateResponse = await fetch(
-//         "https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec",
+//         "https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec",
 //         {
 //           method: "POST",
 //           headers: {
 //             "Content-Type": "application/x-www-form-urlencoded",
 //           },
 //           body: new URLSearchParams({
-//             sheetId: "13t-k1QO-LaJnvtAo2s4qjO97nh9XOqpM3SvTef9CaaY",
+//             sheetId: "1-XC_skvApVDymxDm8O2CtImaDEAnEtChKekT2URbj1E",
 //             sheetName: "INVOICE-DELIVERY",
 //             action: "update",
 //             rowIndex: currentItem.id + 6,
@@ -677,7 +677,7 @@ const GetOut = () => {
     try {
       const timestamp = new Date().getTime();
       const response = await fetch(
-        `https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec?sheet=INVOICE-DELIVERY&timestamp=${timestamp}`
+        `https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec?sheet=INVOICE-DELIVERY&timestamp=${timestamp}`
       );
       const json = await response.json();
 
@@ -756,14 +756,14 @@ const GetOut = () => {
 
     try {
       const updateResponse = await fetch(
-        "https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec",
+        "https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec",
         {
           method: "POST",
           headers: {
             "Content-Type": "application/x-www-form-urlencoded",
           },
           body: new URLSearchParams({
-            sheetId: "13t-k1QO-LaJnvtAo2s4qjO97nh9XOqpM3SvTef9CaaY",
+            sheetId: "1-XC_skvApVDymxDm8O2CtImaDEAnEtChKekT2URbj1E",
             sheetName: "INVOICE-DELIVERY",
             action: "update",
             rowIndex: currentItem.id + 6,

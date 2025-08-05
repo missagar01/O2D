@@ -93,7 +93,7 @@
 //       // Adding timestamp to URL to prevent caching
 //       const timestamp = new Date().getTime();
 //       const response = await fetch(
-//         `https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec?sheet=ORDER-INVOICE&timestamp=${timestamp}`
+//         `https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec?sheet=ORDER-INVOICE&timestamp=${timestamp}`
 //       );
 //       const json = await response.json();
 //       console.log("Fetched data:", json);
@@ -184,7 +184,7 @@
 //             try {
 //               const base64File = reader.result.split(",")[1];
 //               const uploadResponse = await fetch(
-//                 "https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec",
+//                 "https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec",
 //                 {
 //                   method: "POST",
 //                   headers: {
@@ -220,14 +220,14 @@
 
 //       // Update the Google Sheet
 //       const updateResponse = await fetch(
-//         "https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec",
+//         "https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec",
 //         {
 //           method: "POST",
 //           headers: {
 //             "Content-Type": "application/x-www-form-urlencoded",
 //           },
 //           body: new URLSearchParams({
-//             sheetId: "13t-k1QO-LaJnvtAo2s4qjO97nh9XOqpM3SvTef9CaaY",
+//             sheetId: "1-XC_skvApVDymxDm8O2CtImaDEAnEtChKekT2URbj1E",
 //             sheetName: "ORDER-INVOICE",
 //             action: "update",
 //             rowIndex: currentItem.id + 6,
@@ -869,7 +869,7 @@ const FinalWeight = () => {
       // Adding timestamp to URL to prevent caching
       const timestamp = new Date().getTime();
       const response = await fetch(
-        `https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec?sheet=ORDER-INVOICE&timestamp=${timestamp}`
+        `https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec?sheet=ORDER-INVOICE&timestamp=${timestamp}`
       );
       const json = await response.json();
       console.log("Fetched data:", json);
@@ -973,7 +973,7 @@ const FinalWeight = () => {
             try {
               const base64File = reader.result.split(",")[1];
               const uploadResponse = await fetch(
-                "https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec",
+                "https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec",
                 {
                   method: "POST",
                   headers: {
@@ -984,7 +984,7 @@ const FinalWeight = () => {
                     fileName: weighmentCopy.name,
                     base64Data: base64File,
                     mimeType: weighmentCopy.type,
-                    folderId: "1fe-71rHoxr6ZIS56Fsg2R5tnbb5XCpB-",
+                    folderId: "1gWLy3pGZ5VF9EqJjkLwyjjdgRzKmbfRs",
                   }),
                 }
               );
@@ -1009,14 +1009,14 @@ const FinalWeight = () => {
 
       // Update the Google Sheet
       const updateResponse = await fetch(
-        "https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec",
+        "https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec",
         {
           method: "POST",
           headers: {
             "Content-Type": "application/x-www-form-urlencoded",
           },
           body: new URLSearchParams({
-            sheetId: "13t-k1QO-LaJnvtAo2s4qjO97nh9XOqpM3SvTef9CaaY",
+            sheetId: "1-XC_skvApVDymxDm8O2CtImaDEAnEtChKekT2URbj1E",
             sheetName: "ORDER-INVOICE",
             action: "update",
             rowIndex: currentItem.id + 6,

@@ -69,7 +69,7 @@
 //     try {
 //       const timestamp = new Date().getTime();
 //       const response = await fetch(
-//         `https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec?sheet=INVOICE-DELIVERY&timestamp=${timestamp}`
+//         `https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec?sheet=INVOICE-DELIVERY&timestamp=${timestamp}`
 //       );
 //       const json = await response.json();
 //       if (json.success && Array.isArray(json.data)) {
@@ -93,7 +93,7 @@
 //     try {
 //       const timestamp = new Date().getTime();
 //       const response = await fetch(
-//         `https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec?sheet=INVOICE-DELIVERY&timestamp=${timestamp}`
+//         `https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec?sheet=INVOICE-DELIVERY&timestamp=${timestamp}`
 //       );
 //       const json = await response.json();
 //       if (json.success && Array.isArray(json.data)) {
@@ -141,7 +141,7 @@
 //     try {
 //       const timestamp = new Date().getTime();
 //       const response = await fetch(
-//         `https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec?sheet=ORDER-INVOICE&timestamp=${timestamp}`
+//         `https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec?sheet=ORDER-INVOICE&timestamp=${timestamp}`
 //       );
 //       const json = await response.json();
 //       if (json.success && Array.isArray(json.data)) {
@@ -204,7 +204,7 @@
 //     try {
 //       // Fetch broker data from Sauda sheet
 //       const brokerResponse = await fetch(
-//         `https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec?sheet=Sauda&id=1blHC_0TZh9AuZMptHHB-mPfOi8TqGAvLIgxKhlQHva8`
+//         `https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec?sheet=Sauda&id=1blHC_0TZh9AuZMptHHB-mPfOi8TqGAvLIgxKhlQHva8`
 //       );
 //       const brokerJson = await brokerResponse.json();
 //       if (brokerJson.success) {
@@ -247,7 +247,7 @@
 
 //       // Fetch sizes from Main Master sheet
 //       const sizeResponse = await fetch(
-//         `https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec?sheet=Main Master&id=1blHC_0TZh9AuZMptHHB-mPfOi8TqGAvLIgxKhlQHva8`
+//         `https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec?sheet=Main Master&id=1blHC_0TZh9AuZMptHHB-mPfOi8TqGAvLIgxKhlQHva8`
 //       );
 //       const sizeJson = await sizeResponse.json();
 //       if (sizeJson.success) {
@@ -265,7 +265,7 @@
 
 //       // Fetch bill statuses
 //       const statusResponse = await fetch(
-//         `https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec?sheet=Main Master&id=1blHC_0TZh9AuZMptHHB-mPfOi8TqGAvLIgxKhlQHva8`
+//         `https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec?sheet=Main Master&id=1blHC_0TZh9AuZMptHHB-mPfOi8TqGAvLIgxKhlQHva8`
 //       );
 //       const statusJson = await statusResponse.json();
 //       if (statusJson.success) {
@@ -521,7 +521,7 @@
 
 //   const getNextEmptyInvoiceRow = async () => {
 //     const response = await fetch(
-//       "https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec",
+//       "https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec",
 //       {
 //         method: "POST",
 //         headers: {
@@ -529,7 +529,7 @@
 //         },
 //         body: new URLSearchParams({
 //           action: "getNextEmptyRow",
-//           sheetId: "13t-k1QO-LaJnvtAo2s4qjO97nh9XOqpM3SvTef9CaaY",
+//           sheetId: "1-XC_skvApVDymxDm8O2CtImaDEAnEtChKekT2URbj1E",
 //           sheetName: "INVOICE-DELIVERY",
 //           column: "B", // Assuming Invoice No is in column B
 //         }),
@@ -559,7 +559,7 @@
 //       });
 
 //       const uploadResponse = await fetch(
-//         "https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec",
+//         "https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec",
 //         {
 //           method: "POST",
 //           headers: {
@@ -695,14 +695,14 @@
 //         // const rowIndex = currentItem.id + 6 + index;
 
 //         const updateResponse = await fetch(
-//           "https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec",
+//           "https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec",
 //           {
 //             method: "POST",
 //             headers: {
 //               "Content-Type": "application/x-www-form-urlencoded",
 //             },
 //             body: new URLSearchParams({
-//               sheetId: "13t-k1QO-LaJnvtAo2s4qjO97nh9XOqpM3SvTef9CaaY",
+//               sheetId: "1-XC_skvApVDymxDm8O2CtImaDEAnEtChKekT2URbj1E",
 //               sheetName: "INVOICE-DELIVERY",
 //               action: "update",
 //               rowIndex: rowIndex,
@@ -1645,7 +1645,7 @@ const [formData, setFormData] = useState({
     try {
       const timestamp = new Date().getTime();
       const response = await fetch(
-        `https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec?sheet=INVOICE-DELIVERY&timestamp=${timestamp}`
+        `https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec?sheet=INVOICE-DELIVERY&timestamp=${timestamp}`
       );
       const json = await response.json();
       if (json.success && Array.isArray(json.data)) {
@@ -1669,7 +1669,7 @@ const [formData, setFormData] = useState({
     try {
       const timestamp = new Date().getTime();
       const response = await fetch(
-        `https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec?sheet=INVOICE-DELIVERY&timestamp=${timestamp}`
+        `https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec?sheet=INVOICE-DELIVERY&timestamp=${timestamp}`
       );
       const json = await response.json();
       if (json.success && Array.isArray(json.data)) {
@@ -1717,7 +1717,7 @@ const [formData, setFormData] = useState({
     try {
       const timestamp = new Date().getTime();
       const response = await fetch(
-        `https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec?sheet=ORDER-INVOICE&timestamp=${timestamp}`
+        `https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec?sheet=ORDER-INVOICE&timestamp=${timestamp}`
       );
       const json = await response.json();
       if (json.success && Array.isArray(json.data)) {
@@ -1780,7 +1780,7 @@ const [formData, setFormData] = useState({
     try {
       // Fetch broker data from Sauda sheet
       const brokerResponse = await fetch(
-        `https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec?sheet=Sauda&id=1blHC_0TZh9AuZMptHHB-mPfOi8TqGAvLIgxKhlQHva8`
+        `https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec?sheet=Sauda&id=1blHC_0TZh9AuZMptHHB-mPfOi8TqGAvLIgxKhlQHva8`
       );
       const brokerJson = await brokerResponse.json();
       if (brokerJson.success) {
@@ -1823,7 +1823,7 @@ const [formData, setFormData] = useState({
 
       // Fetch sizes from Main Master sheet
       const sizeResponse = await fetch(
-        `https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec?sheet=Main Master&id=1blHC_0TZh9AuZMptHHB-mPfOi8TqGAvLIgxKhlQHva8`
+        `https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec?sheet=Main Master&id=1blHC_0TZh9AuZMptHHB-mPfOi8TqGAvLIgxKhlQHva8`
       );
       const sizeJson = await sizeResponse.json();
       if (sizeJson.success) {
@@ -1841,7 +1841,7 @@ const [formData, setFormData] = useState({
 
       // Fetch bill statuses
       const statusResponse = await fetch(
-        `https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec?sheet=Main Master&id=1blHC_0TZh9AuZMptHHB-mPfOi8TqGAvLIgxKhlQHva8`
+        `https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec?sheet=Main Master&id=1blHC_0TZh9AuZMptHHB-mPfOi8TqGAvLIgxKhlQHva8`
       );
       const statusJson = await statusResponse.json();
       if (statusJson.success) {
@@ -2097,7 +2097,7 @@ const [formData, setFormData] = useState({
 
   const getNextEmptyInvoiceRow = async () => {
     const response = await fetch(
-      "https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec",
+      "https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec",
       {
         method: "POST",
         headers: {
@@ -2105,7 +2105,7 @@ const [formData, setFormData] = useState({
         },
         body: new URLSearchParams({
           action: "getNextEmptyRow",
-          sheetId: "13t-k1QO-LaJnvtAo2s4qjO97nh9XOqpM3SvTef9CaaY",
+          sheetId: "1-XC_skvApVDymxDm8O2CtImaDEAnEtChKekT2URbj1E",
           sheetName: "INVOICE-DELIVERY",
           column: "B", // Assuming Invoice No is in column B
         }),
@@ -2135,7 +2135,7 @@ const [formData, setFormData] = useState({
       });
 
       const uploadResponse = await fetch(
-        "https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec",
+        "https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec",
         {
           method: "POST",
           headers: {
@@ -2146,7 +2146,7 @@ const [formData, setFormData] = useState({
             fileName: `Invoice_${currentItem.erpDoNo}_${Date.now()}.jpg`,
             base64Data: base64Data,
             mimeType: file.type,
-            folderId: "1s20cKM5rrBLD7qZCTXvXuzV1KpXpYWxV",
+            folderId: "1b302zwroDcha28A25ePSRFliseK2eVi_",
           }),
         }
       );
@@ -2271,14 +2271,14 @@ const [formData, setFormData] = useState({
         // const rowIndex = currentItem.id + 6 + index;
 
         const updateResponse = await fetch(
-          "https://script.google.com/macros/s/AKfycbytzkcDJnUk9tKgilwLMh8CSBFYjC_k_kS9wc4a_ylzqTDd2TQH5Z28tiTjWhn7wsfC/exec",
+          "https://script.google.com/macros/s/AKfycbyZduvct8EcQCngsvwUEScboRtMHqZmXxdg5QSrYC8tJ-vi6d_MPBz9UMyXNRHkp3wR/exec",
           {
             method: "POST",
             headers: {
               "Content-Type": "application/x-www-form-urlencoded",
             },
             body: new URLSearchParams({
-              sheetId: "13t-k1QO-LaJnvtAo2s4qjO97nh9XOqpM3SvTef9CaaY",
+              sheetId: "1-XC_skvApVDymxDm8O2CtImaDEAnEtChKekT2URbj1E",
               sheetName: "INVOICE-DELIVERY",
               action: "update",
               rowIndex: rowIndex,
